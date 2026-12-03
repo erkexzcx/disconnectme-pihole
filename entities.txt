@@ -622,6 +622,7 @@ bannerconnect.net
 bannercrowd.net
 barilliance.com
 barion.com
+bartererfaxtingling.com
 bashirian.biz
 basis.net
 basiscommunicatie.nl
@@ -661,6 +662,7 @@ bfmio.com
 bidberry.com
 bidfluence.com
 bidmatic.io
+bidnest.cc
 bidpapers.com
 bidr.io
 bidswitch.net
@@ -884,6 +886,8 @@ childlikeform.com
 chimpstatic.com
 chitika.com
 chitika.net
+chmsrv.com
+chnsrv.com
 chocolateplatform.com
 choozle.com
 cinemabonus.com
@@ -1326,6 +1330,7 @@ ekolay.net
 ekonsilio.io
 eleavers.com
 elfsight.com
+eln7dc.com
 eloqua.com
 email-messaging.com
 email-signature-image.com
@@ -2783,6 +2788,7 @@ opinary.com
 opinionbar.com
 opmnstr.com
 opolen.com.br
+opoxv.com
 opt.ne.jp
 optable.co
 optad360.io
@@ -2871,6 +2877,7 @@ peer39.com
 peer39.net
 peerfly.com
 peerius.com
+pemsrv.com
 pendo.io
 pepperjam.com
 percentmobile.com
@@ -3140,6 +3147,7 @@ resonantrock.com
 resonate.com
 resonateinsights.com
 responder.co.il
+responsiveads.com
 responsys.com
 restrainstorm.com
 restructureinvention.com
@@ -3787,6 +3795,7 @@ tweetmeme.com
 twelvefold.com
 twik.io
 twimg.com
+twinrdengine.com
 twitch.tv
 twitter.com
 twitter.jp
@@ -4148,6 +4157,7 @@ zhihu.com
 zi-scripts.com
 zipmoney.com.au
 zipthelake.com
+zlinkw.com
 zlp6s.pw
 zoominfo.com
 zopim.com

@@ -62,6 +62,7 @@ ad-score.com
 ad-srv.net
 ad-stir.com
 ad.gt
+ad.twinrdengine.com
 ad.wsod.com
 ad2iction.com
 ad2onegroup.com
@@ -487,6 +488,7 @@ banner-rotation.com
 bannerbank.ru
 bannerconnect.net
 barilliance.com
+bartererfaxtingling.com
 bashirian.biz
 basis.net
 bat.bing.com
@@ -679,6 +681,8 @@ childlikeform.com
 chimpstatic.com
 chitika.com
 chitika.net
+chmsrv.com
+chnsrv.com
 chocolateplatform.com
 choozle.com
 cinemabonus.com
@@ -945,6 +949,7 @@ efrontier.com
 ekolay.net
 ekonsilio.io
 eleavers.com
+eln7dc.com
 emarsys.net
 emediate.biz
 emediate.dk
@@ -1744,6 +1749,7 @@ operationchicken.com
 opinary.com
 opinionbar.com
 opmnstr.com
+opoxv.com
 opt.ne.jp
 optad360.io
 opti-digital.com
@@ -1817,6 +1823,7 @@ pecantinglytripod.com
 peer39.com
 peer39.net
 peerfly.com
+pemsrv.com
 pepperjam.com
 percentmobile.com
 perfectfetch.com
@@ -2442,6 +2449,7 @@ tqlkg.com
 tr.line.me
 trace.us.rtbwise.com
 tracecontent.com
+tracenep.bidnest.cc
 track-eu1.hubspot.com
 track.hubspot.com
 trackad.cz
@@ -2735,6 +2743,7 @@ zeppelinradio.com
 zestyhorizon.com
 zipthelake.com
 zjs.klevu.com
+zlinkw.com
 zlp6s.pw
 zstats.klevu.com
 zucks.net
@@ -2768,6 +2777,7 @@ amocrm.ru
 amplitude.com
 amung.us
 analytics.google.com
+analytics.responsiveads.com
 analytics.yahoo.com
 anormal-media.de
 anormal-tracker.de
@@ -4456,6 +4466,7 @@ aunstollarinets.com
 b112j.com
 b2c.com
 bannercrowd.net
+bartererfaxtingling.com
 bashirian.biz
 bestofall.info
 betssonpalantir.com

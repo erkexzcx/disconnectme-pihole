@@ -26,6 +26,7 @@ amocrm.ru
 amplitude.com
 amung.us
 analytics.google.com
+analytics.responsiveads.com
 analytics.yahoo.com
 anormal-media.de
 anormal-tracker.de
