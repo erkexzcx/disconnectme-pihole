@@ -1983,6 +1983,7 @@ icfcdn.com
 icptrack.com
 icrossing.com
 id5-sync.com
+id5-tech.io
 idealmedia.io
 idg.com
 ientry.com
@@ -3679,6 +3680,7 @@ tiktok.com
 tiktokcdn-us.com
 tiktokcdn.com
 tiktokv.us
+tiktokw.us
 tinyletter.com
 tinypass.com
 tinyswans.com
