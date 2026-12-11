@@ -2081,6 +2081,7 @@ rmtag.com
 rmxads.com
 rocketfuel.com
 rockstarwriter.com
+roimediaconsultants.com
 roiservice.com
 rokt.com
 rollconnection.com
@@ -2771,6 +2772,7 @@ adap.tv
 addfreestats.com
 adobedc.net
 advombat.ru
+agma-analytics.de
 aidata.me
 airship.com
 akstat.io
@@ -3001,6 +3003,8 @@ kissinsights.com
 kissmetrics.com
 kissmetrics.io
 leadfeeder.com
+leadid.com
+lfeeder.com
 lightboxcdn.com
 limelight.com
 linezing.com
